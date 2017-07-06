@@ -14,7 +14,7 @@
 NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommons.org/licenses/by-nc-nd/4.0)
   - Locally Cached Copy of PDF: 
 * Electronic Signatures in Law (4th edition, Institute of Advanced Legal Studies for the SAS Humanities Digital Library, School of Advanced Study, University of London, 2016): [http://ials.sas.ac.uk/digital/humanities-digital-library/observing-law-ials-open-book-service-law/electronic-signatures](http://ials.sas.ac.uk/digital/humanities-digital-library/observing-law-ials-open-book-service-law/electronic-signatures)
-  -  [Free Open Access PDF version of Electronic Signatures in Law](http://humanities-digital-library.org/index.php/hdl/catalog/book/2) (4th edition) published under a [Creative Commons Attribution-NonCommercial-
+  -  **[Free Open Access PDF version of Electronic Signatures in Law](http://humanities-digital-library.org/index.php/hdl/catalog/view/electronicsignatures/1/86-1)** (4th edition) published under a [Creative Commons Attribution-NonCommercial-
 NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommons.org/licenses/by-nc-nd/4.0)
 
 

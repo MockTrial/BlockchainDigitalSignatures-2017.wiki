@@ -19,7 +19,7 @@ NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommo
 
 
 * **Digital Evidence and Electronic Signature Law Review:** [http://journals.sas.ac.uk/deeslr](http://journals.sas.ac.uk/deeslr) (also available in the LexisNexis and HeinOnline electronic databases)
-* **Draft Convention on Electronic Evidence:** [http://journals.sas.ac.uk/deeslr/article/view/2321)
+* **Draft Convention on Electronic Evidence:** [http://journals.sas.ac.uk/deeslr/article/view/2321](http://journals.sas.ac.uk/deeslr/article/view/2321)
 
 # This page is a work in progress.  
 

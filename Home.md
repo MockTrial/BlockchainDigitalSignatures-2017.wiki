@@ -18,11 +18,8 @@ NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommo
 NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommons.org/licenses/by-nc-nd/4.0)
   - [Locally cached files](https://github.com/MockTrial/BlockchainDigitalSignatures-2017/tree/master/docs)
 * **Digital Evidence and Electronic Signature Law Review:** [http://journals.sas.ac.uk/deeslr](http://journals.sas.ac.uk/deeslr) (also available in the LexisNexis and HeinOnline electronic databases)
+* **Federal law enforcement electronic law and evidence practice exam** (see pages 69-80): [https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/US-Gov-Evidence-Tests--LGD%20PE%20Questions_v2_2015.pdf](https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/US-Gov-Evidence-Tests--LGD%20PE%20Questions_v2_2015.pdf)
 * **Draft Convention on Electronic Evidence:** [http://journals.sas.ac.uk/deeslr/article/view/2321](http://journals.sas.ac.uk/deeslr/article/view/2321)
-  - [Locally cached files](https://github.com/MockTrial/BlockchainDigitalSignatures-2017/tree/master/docs)
-* https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/US-Gov-Evidence-Tests--LGD%20PE%20Questions_v2_2015.pdf
-
-* Federal law enforcement electronic law and evidence practice exam (see pages 69-80): [https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/US-Gov-Evidence-Tests--LGD%20PE%20Questions_v2_2015.pdf](https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/US-Gov-Evidence-Tests--LGD%20PE%20Questions_v2_2015.pdf)
 
 # This page is a work in progress.  
 

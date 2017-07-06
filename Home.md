@@ -9,8 +9,19 @@
 
 ## Electronic Evidence Related Links
 
+ISBN 978-1-911507-01-7 
+
+
+
 * Electronic Evidence (4th edition, Institute of Advanced Legal Studies for the SAS Humanities Digital Library, School of Advanced Study, University of London, 2017): [http://ials.sas.ac.uk/digital/humanities-digital-library/observing-law-ials-open-book-service-law/electronic-evidence](http://ials.sas.ac.uk/digital/humanities-digital-library/observing-law-ials-open-book-service-law/electronic-evidence)
+  - Free Open Access PDF version [published under a Creative Commons Attribution-NonCommercial-
+NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommons.org/licenses/by-nc-nd/4.0)
+  - Locally Cached Copy of PDF: 
 * Electronic Signatures in Law (4th edition, Institute of Advanced Legal Studies for the SAS Humanities Digital Library, School of Advanced Study, University of London, 2016): [http://ials.sas.ac.uk/digital/humanities-digital-library/observing-law-ials-open-book-service-law/electronic-signatures](http://ials.sas.ac.uk/digital/humanities-digital-library/observing-law-ials-open-book-service-law/electronic-signatures)
+  -  [Free Open Access PDF version of Electronic Signatures in Law](http://humanities-digital-library.org/index.php/hdl/catalog/book/2) (4th edition) [published under a Creative Commons Attribution-NonCommercial-
+NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommons.org/licenses/by-nc-nd/4.0)
+
+
 * Digital Evidence and Electronic Signature Law Review: [http://journals.sas.ac.uk/deeslr](http://journals.sas.ac.uk/deeslr) (also available in the LexisNexis and HeinOnline electronic databases)
 * Draft Convention on Electronic Evidence: [http://journals.sas.ac.uk/deeslr/article/view/2321/2245](http://journals.sas.ac.uk/deeslr/article/view/2321/2245)
 

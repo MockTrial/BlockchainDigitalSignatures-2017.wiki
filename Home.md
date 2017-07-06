@@ -17,9 +17,11 @@ NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommo
   -  **[Free Open Access PDF version of Electronic Signatures in Law](http://humanities-digital-library.org/index.php/hdl/catalog/view/electronicsignatures/1/86-1)** (4th edition) published under a [Creative Commons Attribution-NonCommercial-
 NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license](https://creativecommons.org/licenses/by-nc-nd/4.0)
   - [Locally cached files](https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/ElectronicSignaturesStephenMason.pdf)
+* **Draft Convention on Electronic Evidence:** [http://journals.sas.ac.uk/deeslr/article/view/2321](http://journals.sas.ac.uk/deeslr/article/view/2321)
+  - [Locally cached files](https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/DraftInternationalLaw--2321-3518-2-PB.pdf)
 * **Digital Evidence and Electronic Signature Law Review:** [http://journals.sas.ac.uk/deeslr](http://journals.sas.ac.uk/deeslr) (also available in the LexisNexis and HeinOnline electronic databases)
 * **Federal law enforcement electronic law and evidence practice exam** (see pages 69-80): [https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/US-Gov-Evidence-Tests--LGD%20PE%20Questions_v2_2015.pdf](https://github.com/MockTrial/BlockchainDigitalSignatures-2017/blob/master/docs/US-Gov-Evidence-Tests--LGD%20PE%20Questions_v2_2015.pdf)
-* **Draft Convention on Electronic Evidence:** [http://journals.sas.ac.uk/deeslr/article/view/2321](http://journals.sas.ac.uk/deeslr/article/view/2321)
+
 
 # This page is a work in progress.  
 
